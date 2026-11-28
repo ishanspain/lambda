@@ -1,3 +1,4 @@
+// @ts-check
 import { build } from "esbuild";
 import AdmZip from "adm-zip";
 import { execFileSync } from "node:child_process";
